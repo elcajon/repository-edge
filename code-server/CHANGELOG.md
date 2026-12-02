@@ -340,3 +340,4 @@
 - ⬆️ Update microsoft/vscode-pull-request-github to v0.182.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1319](https://github.com/elcajon/app-code-server/pull/1319))
 - ⬆️ Update DavidAnson/vscode-markdownlint to v0.63.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1320](https://github.com/elcajon/app-code-server/pull/1320))
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1321](https://github.com/elcajon/app-code-server/pull/1321))
+- ⬆️ Update esphome to v2026.11.2 @[renovate[bot]](https://github.com/apps/renovate) ([#1322](https://github.com/elcajon/app-code-server/pull/1322))
