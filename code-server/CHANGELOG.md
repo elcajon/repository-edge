@@ -343,3 +343,4 @@
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1321](https://github.com/elcajon/app-code-server/pull/1321))
 - ⬆️ Update esphome to v2026.11.2 @[renovate[bot]](https://github.com/apps/renovate) ([#1322](https://github.com/elcajon/app-code-server/pull/1322))
 - ⬆️ Update tailscale/tailscale to v1.106.3 @[renovate[bot]](https://github.com/apps/renovate) ([#1323](https://github.com/elcajon/app-code-server/pull/1323))
+- ⬆️ Update primer/github-vscode-theme to v6.4.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1324](https://github.com/elcajon/app-code-server/pull/1324))

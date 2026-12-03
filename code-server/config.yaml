@@ -1,5 +1,5 @@
 name: Advanced Code Server
-version: afeaa30
+version: b71d98d
 slug: code-server
 description: Code Server experience integrated in the Home Assistant frontend.
 url: https://github.com/elcajon/app-code-server
