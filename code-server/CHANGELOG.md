@@ -344,3 +344,4 @@
 - ⬆️ Update esphome to v2026.11.2 @[renovate[bot]](https://github.com/apps/renovate) ([#1322](https://github.com/elcajon/app-code-server/pull/1322))
 - ⬆️ Update tailscale/tailscale to v1.106.3 @[renovate[bot]](https://github.com/apps/renovate) ([#1323](https://github.com/elcajon/app-code-server/pull/1323))
 - ⬆️ Update primer/github-vscode-theme to v6.4.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1324](https://github.com/elcajon/app-code-server/pull/1324))
+- ⬆️ Update home-assistant/cli to v6.1.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1325](https://github.com/elcajon/app-code-server/pull/1325))
