@@ -31,6 +31,7 @@
 - Use official release drafter, as a standalone workflow, without delay [@lmagyar](https://github.com/lmagyar) ([#1157](https://github.com/elcajon/app-code-server/pull/1157))
 - 🔧 Track Debian package pins via Renovate deb datasource [@elcajon](https://github.com/elcajon) ([#1220](https://github.com/elcajon/app-code-server/pull/1220))
 - 👷 Run CI once per PR and tighten workflow permissions [@elcajon](https://github.com/elcajon) ([#1227](https://github.com/elcajon/app-code-server/pull/1227))
+- 👷 Use pull_request trigger for PR Labels workflow [@elcajon](https://github.com/elcajon) ([#1326](https://github.com/elcajon/app-code-server/pull/1326))
 
 ### 📚 Documentation
 
@@ -341,3 +342,4 @@
 - ⬆️ Update DavidAnson/vscode-markdownlint to v0.63.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1320](https://github.com/elcajon/app-code-server/pull/1320))
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1321](https://github.com/elcajon/app-code-server/pull/1321))
 - ⬆️ Update esphome to v2026.11.2 @[renovate[bot]](https://github.com/apps/renovate) ([#1322](https://github.com/elcajon/app-code-server/pull/1322))
+- ⬆️ Update tailscale/tailscale to v1.106.3 @[renovate[bot]](https://github.com/apps/renovate) ([#1323](https://github.com/elcajon/app-code-server/pull/1323))
