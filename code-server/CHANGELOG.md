@@ -347,3 +347,4 @@
 - ⬆️ Update home-assistant/cli to v6.1.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1325](https://github.com/elcajon/app-code-server/pull/1325))
 - ⬆️ Update pkief/vscode-material-icon-theme to v5.41.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1328](https://github.com/elcajon/app-code-server/pull/1328))
 - ⬆️ Update tailscale/tailscale to v1.106.4 @[renovate[bot]](https://github.com/apps/renovate) ([#1327](https://github.com/elcajon/app-code-server/pull/1327))
+- ⬆️ Update primer/github-vscode-theme to v6.5.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1329](https://github.com/elcajon/app-code-server/pull/1329))
