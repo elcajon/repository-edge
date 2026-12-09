@@ -349,3 +349,5 @@
 - ⬆️ Update tailscale/tailscale to v1.106.4 @[renovate[bot]](https://github.com/apps/renovate) ([#1327](https://github.com/elcajon/app-code-server/pull/1327))
 - ⬆️ Update primer/github-vscode-theme to v6.5.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1329](https://github.com/elcajon/app-code-server/pull/1329))
 - ⬆️ Update coder/code-server to v4.149.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1330](https://github.com/elcajon/app-code-server/pull/1330))
+- ⬆️ Update primer/github-vscode-theme to v6.6.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1332](https://github.com/elcajon/app-code-server/pull/1332))
+- ⬆️ Update coder/code-server to v4.149.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1331](https://github.com/elcajon/app-code-server/pull/1331))
