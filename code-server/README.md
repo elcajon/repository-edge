@@ -37,6 +37,6 @@ This repository was created for:
 
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-60b19dc-blue.svg
-[release]: https://github.com/elcajon/app-code-server/tree/60b19dc
+[release-shield]: https://img.shields.io/badge/version-64e5ba1-blue.svg
+[release]: https://github.com/elcajon/app-code-server/tree/64e5ba1
 [hassio-addons]: https://github.com/hassio-addons/app-vscode
