@@ -354,3 +354,4 @@
 - ⬆️ Update microsoft/vscode-pull-request-github to v0.184.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1333](https://github.com/elcajon/app-code-server/pull/1333))
 - ⬆️ Update primer/github-vscode-theme to v6.6.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1334](https://github.com/elcajon/app-code-server/pull/1334))
 - ⬆️ Update coder/code-server to v4.150.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1335](https://github.com/elcajon/app-code-server/pull/1335))
+- ⬆️ Update astral-sh/ruff-vscode to v2026.100.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1336](https://github.com/elcajon/app-code-server/pull/1336))
