@@ -2,6 +2,7 @@
 
 ## Unreleased changes since dev - 2026-09-18
 
+- ⬆️ Update python3 to v3.14.11-r0 (#36)
 - ⬆️ Update actions/setup-node action to v7.2.0 (#35)
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.0.12 (#33)
 - ⬆️ Update python3 to v3.14.10-r2 (#32)

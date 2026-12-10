@@ -108,10 +108,10 @@ SOFTWARE.
 [code-server-version-shield]: https://img.shields.io/badge/version-60b19dc-blue.svg
 [code-server-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [code-server-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
-[addon-app-assistant]: https://github.com/elcajon/app-assistant/tree/59a4a62
-[addon-doc-app-assistant]: https://github.com/elcajon/app-assistant/blob/59a4a62/README.md
+[addon-app-assistant]: https://github.com/elcajon/app-assistant/tree/d0e8a36
+[addon-doc-app-assistant]: https://github.com/elcajon/app-assistant/blob/d0e8a36/README.md
 [app-assistant-issue]: https://github.com/elcajon/app-assistant/issues
-[app-assistant-version-shield]: https://img.shields.io/badge/version-59a4a62-blue.svg
+[app-assistant-version-shield]: https://img.shields.io/badge/version-d0e8a36-blue.svg
 [app-assistant-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [app-assistant-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [gitlabci-shield]: https://gitlab.com/elcajon/repository-edge/badges/master/pipeline.svg
