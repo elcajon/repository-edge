@@ -355,3 +355,5 @@
 - ⬆️ Update primer/github-vscode-theme to v6.6.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1334](https://github.com/elcajon/app-code-server/pull/1334))
 - ⬆️ Update coder/code-server to v4.150.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1335](https://github.com/elcajon/app-code-server/pull/1335))
 - ⬆️ Update astral-sh/ruff-vscode to v2026.100.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1336](https://github.com/elcajon/app-code-server/pull/1336))
+- ⬆️ Update docker-ce-cli to v5:29.10.2-1~debian.13~trixie @[renovate[bot]](https://github.com/apps/renovate) ([#1337](https://github.com/elcajon/app-code-server/pull/1337))
+- ⬆️ Update esphome to v2026.11.3 @[renovate[bot]](https://github.com/apps/renovate) ([#1338](https://github.com/elcajon/app-code-server/pull/1338))
