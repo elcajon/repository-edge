@@ -357,3 +357,4 @@
 - ⬆️ Update astral-sh/ruff-vscode to v2026.100.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1336](https://github.com/elcajon/app-code-server/pull/1336))
 - ⬆️ Update docker-ce-cli to v5:29.10.2-1~debian.13~trixie @[renovate[bot]](https://github.com/apps/renovate) ([#1337](https://github.com/elcajon/app-code-server/pull/1337))
 - ⬆️ Update esphome to v2026.11.3 @[renovate[bot]](https://github.com/apps/renovate) ([#1338](https://github.com/elcajon/app-code-server/pull/1338))
+- ⬆️ Update tailscale/tailscale to v1.106.5 @[renovate[bot]](https://github.com/apps/renovate) ([#1339](https://github.com/elcajon/app-code-server/pull/1339))
