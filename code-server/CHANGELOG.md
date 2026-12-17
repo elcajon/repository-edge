@@ -361,3 +361,4 @@
 - ⬆️ Update mikefarah/yq to v4.55.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1340](https://github.com/elcajon/app-code-server/pull/1340))
 - ⬆️ Update tailscale/tailscale to v1.106.6 @[renovate[bot]](https://github.com/apps/renovate) ([#1341](https://github.com/elcajon/app-code-server/pull/1341))
 - ⬆️ Update esphome to v2026.12.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1343](https://github.com/elcajon/app-code-server/pull/1343))
+- ⬆️ Update primer/github-vscode-theme to v6.7.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1344](https://github.com/elcajon/app-code-server/pull/1344))
