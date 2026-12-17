@@ -360,3 +360,4 @@
 - ⬆️ Update tailscale/tailscale to v1.106.5 @[renovate[bot]](https://github.com/apps/renovate) ([#1339](https://github.com/elcajon/app-code-server/pull/1339))
 - ⬆️ Update mikefarah/yq to v4.55.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1340](https://github.com/elcajon/app-code-server/pull/1340))
 - ⬆️ Update tailscale/tailscale to v1.106.6 @[renovate[bot]](https://github.com/apps/renovate) ([#1341](https://github.com/elcajon/app-code-server/pull/1341))
+- ⬆️ Update esphome to v2026.12.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1343](https://github.com/elcajon/app-code-server/pull/1343))
