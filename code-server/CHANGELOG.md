@@ -363,3 +363,4 @@
 - ⬆️ Update esphome to v2026.12.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1343](https://github.com/elcajon/app-code-server/pull/1343))
 - ⬆️ Update primer/github-vscode-theme to v6.7.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1344](https://github.com/elcajon/app-code-server/pull/1344))
 - ⬆️ Update coder/code-server to v4.151.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1345](https://github.com/elcajon/app-code-server/pull/1345))
+- ⬆️ Update astral-sh/ruff-vscode to v2026.102.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1346](https://github.com/elcajon/app-code-server/pull/1346))
