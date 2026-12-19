@@ -102,10 +102,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-[addon-code-server]: https://github.com/elcajon/app-code-server/tree/de6863f
-[addon-doc-code-server]: https://github.com/elcajon/app-code-server/blob/de6863f/README.md
+[addon-code-server]: https://github.com/elcajon/app-code-server/tree/9de1cba
+[addon-doc-code-server]: https://github.com/elcajon/app-code-server/blob/9de1cba/README.md
 [code-server-issue]: https://github.com/elcajon/app-code-server/issues
-[code-server-version-shield]: https://img.shields.io/badge/version-de6863f-blue.svg
+[code-server-version-shield]: https://img.shields.io/badge/version-9de1cba-blue.svg
 [code-server-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [code-server-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [addon-app-assistant]: https://github.com/elcajon/app-assistant/tree/d0e8a36
