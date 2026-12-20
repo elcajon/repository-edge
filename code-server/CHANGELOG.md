@@ -22,7 +22,6 @@
 
 ### 🧰 Maintenance
 
-- Update CI [@elcajon](https://github.com/elcajon) ([#988](https://github.com/elcajon/app-code-server/pull/988))
 - Run release drafter as last job in CI [@lmagyar](https://github.com/lmagyar) ([#1001](https://github.com/elcajon/app-code-server/pull/1001))
 - Add PR's url to the release draft [@lmagyar](https://github.com/lmagyar) ([#1006](https://github.com/elcajon/app-code-server/pull/1006))
 - Update Repository dispatch [@elcajon](https://github.com/elcajon) ([#1008](https://github.com/elcajon/app-code-server/pull/1008))
@@ -365,3 +364,4 @@
 - ⬆️ Update coder/code-server to v4.151.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1345](https://github.com/elcajon/app-code-server/pull/1345))
 - ⬆️ Update astral-sh/ruff-vscode to v2026.102.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1346](https://github.com/elcajon/app-code-server/pull/1346))
 - ⬆️ Update home-assistant/cli to v6.2.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1347](https://github.com/elcajon/app-code-server/pull/1347))
+- ⬆️ Update homeassistant-apps/workflows digest to 119a8f3 @[renovate[bot]](https://github.com/apps/renovate) ([#1348](https://github.com/elcajon/app-code-server/pull/1348))
