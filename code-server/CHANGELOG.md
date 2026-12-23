@@ -366,3 +366,5 @@
 - ⬆️ Update home-assistant/cli to v6.2.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1347](https://github.com/elcajon/app-code-server/pull/1347))
 - ⬆️ Update homeassistant-apps/workflows digest to 119a8f3 @[renovate[bot]](https://github.com/apps/renovate) ([#1348](https://github.com/elcajon/app-code-server/pull/1348))
 - ⬆️ Update esphome to v2026.12.2 @[renovate[bot]](https://github.com/apps/renovate) ([#1349](https://github.com/elcajon/app-code-server/pull/1349))
+- ⬆️ Update primer/github-vscode-theme to v6.8.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1350](https://github.com/elcajon/app-code-server/pull/1350))
+- ⬆️: migrate Renovate config @[renovate[bot]](https://github.com/apps/renovate) ([#1351](https://github.com/elcajon/app-code-server/pull/1351))
