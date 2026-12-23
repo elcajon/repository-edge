@@ -13,6 +13,7 @@
 - 🐛 Install Prettier extension from esbenp publisher [@elcajon](https://github.com/elcajon) ([#1234](https://github.com/elcajon/app-code-server/pull/1234))
 - ⚡️ Build downloads on the build platform instead of under emulation [@elcajon](https://github.com/elcajon) ([#1238](https://github.com/elcajon/app-code-server/pull/1238))
 - 🚑 Ship the extensions list in the final image again [@elcajon](https://github.com/elcajon) ([#1240](https://github.com/elcajon/app-code-server/pull/1240))
+- Fix custom services and log errors, follow current app requirements [@elcajon](https://github.com/elcajon) ([#1352](https://github.com/elcajon/app-code-server/pull/1352))
 
 ### 🚀 Enhancements
 
