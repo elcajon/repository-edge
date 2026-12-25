@@ -369,3 +369,4 @@
 - ⬆️ Update esphome to v2026.12.2 @[renovate[bot]](https://github.com/apps/renovate) ([#1349](https://github.com/elcajon/app-code-server/pull/1349))
 - ⬆️ Update primer/github-vscode-theme to v6.8.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1350](https://github.com/elcajon/app-code-server/pull/1350))
 - ⬆️: migrate Renovate config @[renovate[bot]](https://github.com/apps/renovate) ([#1351](https://github.com/elcajon/app-code-server/pull/1351))
+- ⬆️ Update emilast/vscode-logfile-highlighter to v4.2.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1353](https://github.com/elcajon/app-code-server/pull/1353))
