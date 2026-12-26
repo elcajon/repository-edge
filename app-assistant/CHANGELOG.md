@@ -2,6 +2,8 @@
 
 ## Unreleased changes since dev - 2026-09-18
 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 (#34)
+- ⬆️ Update ruff to v0.17.8 (#24)
 - ⬆️ Update pytest to v9.2.0 (#27)
 - ⬆️ Update node to v26 (#28)
 - ⬆️ Update PyYAML to v6.0.5 (#31)
