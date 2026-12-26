@@ -114,8 +114,6 @@ SOFTWARE.
 [app-assistant-version-shield]: https://img.shields.io/badge/version-217c73c-blue.svg
 [app-assistant-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [app-assistant-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
-[gitlabci-shield]: https://gitlab.com/elcajon/repository-edge/badges/master/pipeline.svg
-[gitlabci]: https://gitlab.com/elcajon/repository-edge/pipelines
 [issue]: https://github.com/elcajon/repository-edge/issues
 [license-shield]: https://img.shields.io/github/license/elcajon/repository-edge.svg
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
