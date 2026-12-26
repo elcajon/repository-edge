@@ -32,6 +32,7 @@
 - 🔧 Track Debian package pins via Renovate deb datasource [@elcajon](https://github.com/elcajon) ([#1220](https://github.com/elcajon/app-code-server/pull/1220))
 - 👷 Run CI once per PR and tighten workflow permissions [@elcajon](https://github.com/elcajon) ([#1227](https://github.com/elcajon/app-code-server/pull/1227))
 - 👷 Use pull_request trigger for PR Labels workflow [@elcajon](https://github.com/elcajon) ([#1326](https://github.com/elcajon/app-code-server/pull/1326))
+- Deploy the commit that CI checked, track more updates [@elcajon](https://github.com/elcajon) ([#1354](https://github.com/elcajon/app-code-server/pull/1354))
 
 ### 📚 Documentation
 
