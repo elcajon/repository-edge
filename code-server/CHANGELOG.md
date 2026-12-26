@@ -40,6 +40,7 @@
 - Update Repository dispatch [@elcajon](https://github.com/elcajon) ([#1008](https://github.com/elcajon/app-code-server/pull/1008))
 - 📝 Clarify differences from Studio Code Server in README and docs [@elcajon](https://github.com/elcajon) ([#1223](https://github.com/elcajon/app-code-server/pull/1223))
 - 🏗️ Follow Home Assistant's add-on to app rename and restore aarch64 [@elcajon](https://github.com/elcajon) ([#1224](https://github.com/elcajon/app-code-server/pull/1224))
+- Remove the duplicate bug report template [@elcajon](https://github.com/elcajon) ([#1356](https://github.com/elcajon/app-code-server/pull/1356))
 
 ### ⬆️ Dependency updates
 
@@ -371,3 +372,4 @@
 - ⬆️ Update primer/github-vscode-theme to v6.8.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1350](https://github.com/elcajon/app-code-server/pull/1350))
 - ⬆️: migrate Renovate config @[renovate[bot]](https://github.com/apps/renovate) ([#1351](https://github.com/elcajon/app-code-server/pull/1351))
 - ⬆️ Update emilast/vscode-logfile-highlighter to v4.2.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1353](https://github.com/elcajon/app-code-server/pull/1353))
+- ⬆️ Update oderwat/indent-rainbow to v8.4.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1355](https://github.com/elcajon/app-code-server/pull/1355))
