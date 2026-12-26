@@ -2,6 +2,7 @@
 
 ## Unreleased changes since dev - 2026-09-18
 
+- Update base image to 22.0.0 and migrate the release drafter config (#38)
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 (#34)
 - ⬆️ Update ruff to v0.17.8 (#24)
 - ⬆️ Update pytest to v9.2.0 (#27)
