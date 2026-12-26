@@ -1,6 +1,9 @@
 ---
 name: Lint
 
+permissions:
+  contents: read
+
 # yamllint disable-line rule:truthy
 on:
   push:
@@ -13,4 +16,4 @@ on:
 
 jobs:
   workflows:
-    uses: homeassistant-apps/workflows/.github/workflows/repository-lint.yaml@main
+    uses: homeassistant-apps/workflows/.github/workflows/repository-lint.yaml@119a8f3662edb99963a4df90f21c444f99066a59 # main

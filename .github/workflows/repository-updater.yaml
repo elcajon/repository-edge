@@ -1,6 +1,8 @@
 ---
 name: Repository Updater
 
+permissions: {}
+
 # yamllint disable-line rule:truthy
 on:
   repository_dispatch:
@@ -13,14 +15,14 @@ jobs:
     steps:
       - name: 🔐 Load 1Password secrets
         id: load-op
-        uses: 1password/load-secrets-action@55bb48c218ea7595f76ba4566718d9d09d9ab9c8
+        uses: 1password/load-secrets-action@55bb48c218ea7595f76ba4566718d9d09d9ab9c8 # v5.0.2
         with:
           export-env: true
         env:
           OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
           KEY: "op://CI/Github Token/Anmeldedaten"
       - name: 🚀 Run Repository Updater
-        uses: homeassistant-apps/action-repository-updater@v1.4.1
+        uses: homeassistant-apps/action-repository-updater@7839af73b7984bf26879c8eae1a3e3a16b2e3565 # v1.4.1
         with:
           addon: ${{ github.event.client_payload.addon }}
           repository: ${{ github.repository }}

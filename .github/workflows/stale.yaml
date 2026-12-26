@@ -1,6 +1,10 @@
 ---
 name: Stale
 
+permissions:
+  issues: write
+  pull-requests: write
+
 # yamllint disable-line rule:truthy
 on:
   schedule:
@@ -9,4 +13,4 @@ on:
 
 jobs:
   workflows:
-    uses: homeassistant-apps/workflows/.github/workflows/stale.yaml@main
+    uses: homeassistant-apps/workflows/.github/workflows/stale.yaml@119a8f3662edb99963a4df90f21c444f99066a59 # main
