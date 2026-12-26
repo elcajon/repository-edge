@@ -2,6 +2,10 @@
 
 ## Unreleased changes since dev - 2026-09-18
 
+- ⬆️ Update pytest to v9.2.0 (#27)
+- ⬆️ Update node to v26 (#28)
+- ⬆️ Update PyYAML to v6.0.5 (#31)
+- ⬆️ Update homeassistant-apps/workflows digest to 119a8f3 (#21)
 - ⬆️ Update python3 to v3.14.11-r0 (#36)
 - ⬆️ Update actions/setup-node action to v7.2.0 (#35)
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.0.12 (#33)
