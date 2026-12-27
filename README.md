@@ -39,16 +39,6 @@ https://github.com/elcajon/repository-edge
 
 ## Add-ons provided by this repository
 
-### &#10003; [Advanced Code Server][addon-code-server]
-
-![Latest Version][code-server-version-shield]
-![Supports aarch64 Architecture][code-server-aarch64-shield]
-![Supports amd64 Architecture][code-server-amd64-shield]
-
-Code Server experience integrated in the Home Assistant frontend.
-
-[:books: Advanced Code Server add-on documentation][addon-doc-code-server]
-
 ### &#10003; [App Assistant][addon-app-assistant]
 
 ![Latest Version][app-assistant-version-shield]
@@ -73,7 +63,6 @@ Open an issue here on GitHub. Note, we use a separate
 GitHub repository for each add-on. Please ensure you are creating the issue
 on the correct GitHub repository matching the add-on.
 
-- [Open an issue for the add-on: Advanced Code Server][code-server-issue]
 - [Open an issue for the add-on: App Assistant][app-assistant-issue]
 
 For a general repository issue or add-on ideas [open an issue here][issue]
@@ -102,12 +91,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-[addon-code-server]: https://github.com/elcajon/app-code-server/tree/bc1b98e
-[addon-doc-code-server]: https://github.com/elcajon/app-code-server/blob/bc1b98e/README.md
-[code-server-issue]: https://github.com/elcajon/app-code-server/issues
-[code-server-version-shield]: https://img.shields.io/badge/version-bc1b98e-blue.svg
-[code-server-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
-[code-server-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [addon-app-assistant]: https://github.com/elcajon/app-assistant/tree/798173d
 [addon-doc-app-assistant]: https://github.com/elcajon/app-assistant/blob/798173d/README.md
 [app-assistant-issue]: https://github.com/elcajon/app-assistant/issues

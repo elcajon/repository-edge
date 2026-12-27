@@ -1,6 +1,0 @@
----
-configuration:
-  log_level:
-    name: Log Level
-    description: >-
-      Bestimmt das Log Level für die App und den Code-Server-Dienst.
