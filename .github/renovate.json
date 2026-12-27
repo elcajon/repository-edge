@@ -1,14 +1,38 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "The defaults and the first four packageRules are shared between several repositories, keep them in sync. Everything after them is specific to this repository.",
+  "extends": [
+    "config:recommended",
+    ":configMigration",
+    "helpers:pinGitHubActionDigestsToSemver"
+  ],
+  "timezone": "Europe/Berlin",
   "rebaseWhen": "behind-base-branch",
-  "dependencyDashboard": {
-    "enabled": true
-  },
   "labels": ["dependencies", "no-stale"],
   "commitMessagePrefix": "⬆️",
   "commitMessageTopic": "{{depName}}",
-  "extends": [
-    "config:recommended",
-    "helpers:pinGitHubActionDigestsToSemver"
+  "minimumReleaseAge": "3 days",
+  "packageRules": [
+    {
+      "description": "Merge minor, patch and pin updates automatically once CI is green. Digest updates carry no version and stay manual",
+      "matchUpdateTypes": ["minor", "patch", "pin", "pinDigest"],
+      "automerge": true
+    },
+    {
+      "description": "Major updates need a manual review",
+      "matchUpdateTypes": ["major"],
+      "automerge": false
+    },
+    {
+      "description": "ghcr.io provides no release timestamps. Without this rule Renovate would hold back every update from there forever",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ghcr.io/**"],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
+    },
+    {
+      "description": "Digest updates often have no release timestamp either and are reviewed by hand, so they need no waiting time",
+      "matchUpdateTypes": ["digest", "pinDigest"],
+      "minimumReleaseAge": null
+    }
   ]
 }
