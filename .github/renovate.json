@@ -12,6 +12,7 @@
   "commitMessagePrefix": "⬆️",
   "commitMessageTopic": "{{depName}}",
   "minimumReleaseAge": "3 days",
+  "platformAutomerge": false,
   "packageRules": [
     {
       "description": "Merge minor, patch and pin updates automatically once CI is green. Digest updates carry no version and stay manual",
