@@ -2,6 +2,7 @@
 
 ## Unreleased changes since dev - 2026-09-18
 
+- Merge pull request #42 from elcajon/renovate/homeassistant-apps-workflows-digest
 - Remove the duplicate bug report template, plan the live tests (#41)
 - Merge pull request #40 from elcajon/renovate/test-tools
 - Test on Python 3.14, fix PR Labels, bundle test tools (#39)
