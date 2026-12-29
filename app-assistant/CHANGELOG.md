@@ -2,6 +2,7 @@
 
 ## Unreleased changes since dev - 2026-09-18
 
+- ⬆️ Update peter-evans/repository-dispatch action to v4.0.2 (#44)
 - Merge pull request #42 from elcajon/renovate/homeassistant-apps-workflows-digest
 - Remove the duplicate bug report template, plan the live tests (#41)
 - Merge pull request #40 from elcajon/renovate/test-tools
