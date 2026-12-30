@@ -2,6 +2,7 @@
 
 ## Unreleased changes since dev - 2026-09-18
 
+- Let Renovate merge everything except major updates (#45)
 - ⬆️ Update homeassistant-apps/workflows digest to 50ea60d (#43)
 - ⬆️ Update peter-evans/repository-dispatch action to v4.0.2 (#44)
 - Merge pull request #42 from elcajon/renovate/homeassistant-apps-workflows-digest
