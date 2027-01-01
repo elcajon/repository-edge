@@ -91,10 +91,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-[addon-app-assistant]: https://github.com/elcajon/app-assistant/tree/fbdb04c
-[addon-doc-app-assistant]: https://github.com/elcajon/app-assistant/blob/fbdb04c/README.md
+[addon-app-assistant]: https://github.com/elcajon/app-assistant/tree/2eb8b16
+[addon-doc-app-assistant]: https://github.com/elcajon/app-assistant/blob/2eb8b16/README.md
 [app-assistant-issue]: https://github.com/elcajon/app-assistant/issues
-[app-assistant-version-shield]: https://img.shields.io/badge/version-fbdb04c-blue.svg
+[app-assistant-version-shield]: https://img.shields.io/badge/version-2eb8b16-blue.svg
 [app-assistant-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [app-assistant-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [issue]: https://github.com/elcajon/repository-edge/issues

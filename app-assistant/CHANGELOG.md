@@ -2,6 +2,8 @@
 
 ## Unreleased changes since dev - 2026-09-18
 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#47)
+- Merge pull request #48 from elcajon/claude/project-thread-xeo8wr
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#46)
 - Let Renovate merge everything except major updates (#45)
 - ⬆️ Update homeassistant-apps/workflows digest to 50ea60d (#43)
