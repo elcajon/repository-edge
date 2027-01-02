@@ -2,6 +2,7 @@
 
 ## Unreleased changes since dev - 2026-09-18
 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#50)
 - ⬆️ Update homeassistant-apps/workflows digest to 3b488c5 (#49)
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#47)
 - Merge pull request #48 from elcajon/claude/project-thread-xeo8wr
